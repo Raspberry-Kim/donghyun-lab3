@@ -31,6 +31,7 @@
 - **앱 코드·문서·그림:** MIT ([LICENSE](LICENSE)). 저작권 © 2026 김동현.
 - **동현랭 실행기:** MIT ([licenses/DONGHYUN-MIT.txt](licenses/DONGHYUN-MIT.txt)).
 - **글꼴:** Black Han Sans, Nanum Gothic Coding, Pretendard — SIL Open Font License 1.1 ([licenses](licenses/)).
+- **띠의 ‘맅’ 글자:** 검은고딕에 없는 글자라, 같은 글꼴의 ㄹ·ㅣ·ㅌ 윤곽을 모아 만든 한 글자짜리 글꼴을 [동현맅](https://github.com/Raspberry-Kim/donghyun-lab25)에서 가져왔다(`fonts/DonghyunRit-Display.woff2`, SIL Open Font License 1.1).
 - **빌드 도구:** Marked 15.0.12 — MIT ([licenses/MARKED-MIT.txt](licenses/MARKED-MIT.txt)). 배포 파일에는 들어가지 않는다.
 
 ## 이것이 아닌 것

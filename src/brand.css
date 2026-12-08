@@ -76,6 +76,8 @@ th{background:var(--surface2)}
 @font-face{font-family:'Black Han Sans';src:url('./fonts/BlackHanSans.woff2') format('woff2');font-display:swap;font-weight:400}
 @font-face{font-family:'Pretendard';src:url('./fonts/PretendardVariable.woff2') format('woff2');font-display:swap;font-weight:100 900}
 @font-face{font-family:'Nanum Gothic Coding';src:url('./fonts/NanumGothicCoding.woff2') format('woff2');font-display:swap;font-weight:400}
+/* ‘맅’(U+B9C5) 한 글자 글꼴 Donghyun Rit Display. 검은고딕에 없는 글자라 같은 글꼴의 윤곽으로 만든 것을 동현맅에서 가져왔다. Copyright 2015 The Black Han Sans Project Authors · SIL Open Font License 1.1 (https://openfontlicense.org) */
+@font-face{font-family:'Black Han Sans';src:url('./fonts/DonghyunRit-Display.woff2') format('woff2');font-display:swap;font-weight:400;unicode-range:U+B9C5}
 .brand-main{font-family:var(--display);font-size:1.375rem;white-space:nowrap}.brand-main>span{background:var(--accent);color:#26211c;padding:0 .3em;border-radius:4px}
 .brand-main sup{font-size:.42em;position:relative;top:-.8em;margin-left:.22em;color:var(--muted)}
 .tabs>span{margin-left:auto;font-size:var(--text-xs);color:var(--muted)}
